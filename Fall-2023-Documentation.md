@@ -4,10 +4,6 @@
  - [Family Creation (advocate, admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/Family-Creation)
  - [User Invite (advocate, admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/User-Invite)
 
-## Page Creation
- - Fill out 
-   - First and Last name of person for page name
-   - 
 
 ## User Roles
  - family
