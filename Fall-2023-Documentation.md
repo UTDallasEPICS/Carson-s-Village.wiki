@@ -1,8 +1,8 @@
 ## List of workflows
- - Donation Management (admin)
- - Page Creation (family, advocate, admin)
- - Family Creation (advocate, admin)
- - User Invite (advocate, admin)
+ - [ Donation Management (admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/Donation-Managment-workflow)
+ - [Page Creation (family, advocate, admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/Page-Creation)
+ - [Family Creation (advocate, admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/Family-Creation)
+ - [User Invite (advocate, admin)](https://github.com/UTDallasEPICS/Carson-s-Village/wiki/User-Invite)
 
 ## Page Creation
  - Fill out 
