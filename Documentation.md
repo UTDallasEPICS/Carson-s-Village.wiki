@@ -4,12 +4,10 @@
  - Family Creation (advocate, admin)
  - User Invite (advocate, admin)
 
-# Donation Management
- - Go to the 'Donations' page on the header.
- - Pick a family and or family page to distribute to using the selection boxes
- - Set the amount to donate manually or use buttons to distribute everything owed to a set of pages in a family or to a page
- - Press Perform Distribution
-
+## Page Creation
+ - Fill out 
+   - First and Last name of person for page name
+   - 
 
 ## User Roles
  - family
