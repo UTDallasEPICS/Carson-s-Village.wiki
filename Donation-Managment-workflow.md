@@ -5,5 +5,6 @@
  - Press Perform Distribution
 
 # Services used
+ - Internally this workflow exists on the FamilyTransactionList / Donation Management Page
  - Use Stripe to send transfer to the connected account
  - Check for the Family's Stripe Connect account and Carson's Village Stripe Balance for adequate funds. 
