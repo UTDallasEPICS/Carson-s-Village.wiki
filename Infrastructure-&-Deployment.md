@@ -11,7 +11,7 @@ Nuxt is built on push and scp'd to the server.
 - Auth0 - authentication
 - Stripe - payment processing
 - AWS S3 - Image Storage
-- AWS S3 - Email Source
+- AWS SES - Email Source
 
 # DNS
 
